@@ -1,0 +1,2 @@
+-- Fitness Center Database SQL Script
+-- Add your SQL code here (tables, insert, update, delete)
